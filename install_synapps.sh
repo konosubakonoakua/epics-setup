@@ -51,7 +51,7 @@ done
 
 # --- Paths (overridable via config file or environment) ---
 EPICS_BASE="${EPICS_BASE:-/opt/epics/base}"
-SUPPORT_DIR="${SUPPORT_DIR:-/opt/epics/support}"
+SUPPORT_DIR="${SUPPORT_DIR:-/opt/epics/modules}"
 SUPPORT_TAG="${SUPPORT_TAG:-R6-3}"
 
 # --- Build settings ---
